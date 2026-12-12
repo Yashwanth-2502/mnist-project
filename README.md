@@ -1,0 +1,2 @@
+# mnist-project
+personal file
